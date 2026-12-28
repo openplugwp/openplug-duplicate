@@ -54,8 +54,9 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 - One option for the settings, and one with the new versions that could not go online, if there are any.
 - On the copies, a few custom fields: which post they were made from, whether somebody has changed them, what you decided to leave as it is. They stay out of the file of Tools, Export.
 - For each person, whether the window opens at every click. For a day, what they have just copied, for Undo.
-- It contacts no other server.
+- For its work it contacts no other server.
 - Deleting the plugin removes all this. The copies you made stay: they are normal posts. When the plugin is turned off, new versions that were waiting for their date go back to draft.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 

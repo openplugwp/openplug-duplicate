@@ -2,14 +2,14 @@
 /**
  * Plugin Name:       OPDuplicate
  * Description:       Copy any post, page or custom post type into a new draft, and check that nothing of the original is left when it goes online.
- * Version:           1.0.1
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       openplug-duplicate
- * Update URI:        false
+ * Update URI:        https://openplugwp.com/plugins/openplug-duplicate/
  *
  * @package OpenPlug\Duplicate
  */
@@ -18,7 +18,7 @@ namespace OpenPlug\Duplicate;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const ACTION  = 'openplug_duplicate';
 // Not the same as ACTION: WordPress runs admin_action_{name} on the lists too, and would take a bulk action for a click on one link.
 const BULK    = 'openplug_duplicate_selected';

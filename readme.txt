@@ -4,7 +4,7 @@ Tags: duplicate post, copy page, clone
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,9 @@ Products are skipped on purpose. WooCommerce already has its own Duplicate link,
 What the page was like before is in the Trash, for as long as your site keeps things there (30 days, unless somebody changed it). “Put it back online” is under its title. The version you take away becomes a draft.
 
 == Changelog ==
+
+= 1.1.0 =
+* From openplugwp.com: new versions show in Dashboard, Updates, and install with a click. Each one is signed, and one that is not ours is refused.
 
 = 1.0.1 =
 * Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.
