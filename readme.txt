@@ -4,7 +4,7 @@ Tags: duplicate post, copy page, clone
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,13 @@ Copy any post, page or custom post type into a new draft, and see what is left o
 
 == Description ==
 
-A click on Duplicate, in your lists, makes a copy and shows it under its original. The plugin says what is a copy of what, and tells you if something of the original is still there when the copy goes online. It works as soon as you activate it.
+A click on Duplicate, in your lists, makes a copy and shows it under its original. Then the plugin goes on helping you after the copy is made:
+
+* It tells you, before a copy goes online, if something of the original is still there: its title, its address, its links.
+* It prepares the new version of a page that is online, and puts it in its place when you say, now or on a date, with a way back.
+* It copies a page with all those below it, or makes many versions from a list.
+
+It works as soon as you activate it.
 
 = Where you find it =
 
@@ -70,6 +76,10 @@ Products are skipped on purpose. WooCommerce already has its own Duplicate link,
 What the page was like before is in the Trash, for as long as your site keeps things there (30 days, unless somebody changed it). “Put it back online” is under its title. The version you take away becomes a draft.
 
 == Changelog ==
+
+= 1.0.1 =
+* Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.
+* The description says better what happens after a copy is made.
 
 = 1.0.0 =
 * First public version.
